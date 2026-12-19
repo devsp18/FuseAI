@@ -1,0 +1,6 @@
+# Core pipeline: standard library only (sqlite3, json, re, statistics).
+# Listed here for completeness / explicitness of what each stage uses.
+
+# Optional: only needed if OPENAI_API_KEY is set and you want live LLM
+# commentary instead of the default rule-based generator.
+openai>=1.0.0

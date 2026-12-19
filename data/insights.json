@@ -1,0 +1,386 @@
+[
+  {
+    "department": "Marketing",
+    "month": 1,
+    "variance_dollars": -4243.25,
+    "variance_pct": -2.892,
+    "commentary": "In January, Marketing expenses came in under budget by $4,243.25, a 2.9% favorable variance. The largest contributing category was Digital Advertising.",
+    "source": "rule_based"
+  },
+  {
+    "department": "Marketing",
+    "month": 2,
+    "variance_dollars": -4299.63,
+    "variance_pct": -2.777,
+    "commentary": "In February, Marketing expenses came in under budget by $4,299.63, a 2.8% favorable variance. The largest contributing category was Digital Advertising.",
+    "source": "rule_based"
+  },
+  {
+    "department": "Marketing",
+    "month": 3,
+    "variance_dollars": -909.03,
+    "variance_pct": -0.558,
+    "commentary": "In March, Marketing expenses came in under budget by $909.03, a 0.6% favorable variance. The largest contributing category was Content Production.",
+    "source": "rule_based"
+  },
+  {
+    "department": "Marketing",
+    "month": 4,
+    "variance_dollars": 2063.4,
+    "variance_pct": 1.266,
+    "commentary": "In April, Marketing expenses exceeded budget by $2,063.40, a 1.3% unfavorable variance. The largest contributing category was Marketing Tools.",
+    "source": "rule_based"
+  },
+  {
+    "department": "Marketing",
+    "month": 5,
+    "variance_dollars": 14851.7,
+    "variance_pct": 8.933,
+    "commentary": "In May, Marketing expenses exceeded budget by $14,851.70, a 8.9% unfavorable variance. The largest contributing category was Digital Advertising.",
+    "source": "rule_based"
+  },
+  {
+    "department": "Marketing",
+    "month": 6,
+    "variance_dollars": -761.9,
+    "variance_pct": -0.467,
+    "commentary": "In June, Marketing expenses came in under budget by $761.90, a 0.5% favorable variance. The largest contributing category was Digital Advertising.",
+    "source": "rule_based"
+  },
+  {
+    "department": "Marketing",
+    "month": 7,
+    "variance_dollars": 7160.33,
+    "variance_pct": 4.775,
+    "commentary": "In July, Marketing expenses exceeded budget by $7,160.33, a 4.8% unfavorable variance. The largest contributing category was Digital Advertising.",
+    "source": "rule_based"
+  },
+  {
+    "department": "Marketing",
+    "month": 8,
+    "variance_dollars": 6789.28,
+    "variance_pct": 4.384,
+    "commentary": "In August, Marketing expenses exceeded budget by $6,789.28, a 4.4% unfavorable variance. The largest contributing category was Digital Advertising.",
+    "source": "rule_based"
+  },
+  {
+    "department": "Marketing",
+    "month": 9,
+    "variance_dollars": 7427.73,
+    "variance_pct": 4.424,
+    "commentary": "In September, Marketing expenses exceeded budget by $7,427.73, a 4.4% unfavorable variance. The largest contributing category was Digital Advertising.",
+    "source": "rule_based"
+  },
+  {
+    "department": "Marketing",
+    "month": 10,
+    "variance_dollars": 7881.06,
+    "variance_pct": 4.477,
+    "commentary": "In October, Marketing expenses exceeded budget by $7,881.06, a 4.5% unfavorable variance. The largest contributing category was Digital Advertising.",
+    "source": "rule_based"
+  },
+  {
+    "department": "Marketing",
+    "month": 11,
+    "variance_dollars": 626.44,
+    "variance_pct": 0.349,
+    "commentary": "In November, Marketing expenses exceeded budget by $626.44, a 0.3% unfavorable variance. The largest contributing category was Content Production.",
+    "source": "rule_based"
+  },
+  {
+    "department": "Marketing",
+    "month": 12,
+    "variance_dollars": -4511.11,
+    "variance_pct": -2.471,
+    "commentary": "In December, Marketing expenses came in under budget by $4,511.11, a 2.5% favorable variance. The largest contributing category was Events & Sponsorships.",
+    "source": "rule_based"
+  },
+  {
+    "department": "Operations",
+    "month": 1,
+    "variance_dollars": 2163.19,
+    "variance_pct": 1.592,
+    "commentary": "In January, Operations expenses exceeded budget by $2,163.19, a 1.6% unfavorable variance. The largest contributing category was Supplies & Equipment.",
+    "source": "rule_based"
+  },
+  {
+    "department": "Operations",
+    "month": 2,
+    "variance_dollars": -1718.33,
+    "variance_pct": -1.198,
+    "commentary": "In February, Operations expenses came in under budget by $1,718.33, a 1.2% favorable variance. The largest contributing category was Facilities.",
+    "source": "rule_based"
+  },
+  {
+    "department": "Operations",
+    "month": 3,
+    "variance_dollars": -13572.54,
+    "variance_pct": -8.988,
+    "commentary": "In March, Operations expenses came in under budget by $13,572.54, a 9.0% favorable variance. The largest contributing category was Facilities.",
+    "source": "rule_based"
+  },
+  {
+    "department": "Operations",
+    "month": 4,
+    "variance_dollars": 4481.09,
+    "variance_pct": 2.968,
+    "commentary": "In April, Operations expenses exceeded budget by $4,481.09, a 3.0% unfavorable variance. The largest contributing category was Facilities.",
+    "source": "rule_based"
+  },
+  {
+    "department": "Operations",
+    "month": 5,
+    "variance_dollars": 5786.17,
+    "variance_pct": 3.757,
+    "commentary": "In May, Operations expenses exceeded budget by $5,786.17, a 3.8% unfavorable variance. The largest contributing category was Facilities.",
+    "source": "rule_based"
+  },
+  {
+    "department": "Operations",
+    "month": 6,
+    "variance_dollars": -3965.5,
+    "variance_pct": -2.626,
+    "commentary": "In June, Operations expenses came in under budget by $3,965.50, a 2.6% favorable variance. The largest contributing category was Facilities.",
+    "source": "rule_based"
+  },
+  {
+    "department": "Operations",
+    "month": 7,
+    "variance_dollars": 565.34,
+    "variance_pct": 0.407,
+    "commentary": "In July, Operations expenses exceeded budget by $565.34, a 0.4% unfavorable variance. The largest contributing category was Facilities.",
+    "source": "rule_based"
+  },
+  {
+    "department": "Operations",
+    "month": 8,
+    "variance_dollars": -5551.04,
+    "variance_pct": -3.87,
+    "commentary": "In August, Operations expenses came in under budget by $5,551.04, a 3.9% favorable variance. The largest contributing category was Facilities.",
+    "source": "rule_based"
+  },
+  {
+    "department": "Operations",
+    "month": 9,
+    "variance_dollars": -6971.82,
+    "variance_pct": -4.483,
+    "commentary": "In September, Operations expenses came in under budget by $6,971.82, a 4.5% favorable variance. The largest contributing category was Facilities.",
+    "source": "rule_based"
+  },
+  {
+    "department": "Operations",
+    "month": 10,
+    "variance_dollars": 4409.78,
+    "variance_pct": 2.704,
+    "commentary": "In October, Operations expenses exceeded budget by $4,409.78, a 2.7% unfavorable variance. The largest contributing category was Facilities.",
+    "source": "rule_based"
+  },
+  {
+    "department": "Operations",
+    "month": 11,
+    "variance_dollars": 7327.8,
+    "variance_pct": 4.412,
+    "commentary": "In November, Operations expenses exceeded budget by $7,327.80, a 4.4% unfavorable variance. The largest contributing category was Logistics & Shipping.",
+    "source": "rule_based"
+  },
+  {
+    "department": "Operations",
+    "month": 12,
+    "variance_dollars": 4133.33,
+    "variance_pct": 2.444,
+    "commentary": "In December, Operations expenses exceeded budget by $4,133.33, a 2.4% unfavorable variance. The largest contributing category was Facilities.",
+    "source": "rule_based"
+  },
+  {
+    "department": "Sales",
+    "month": 1,
+    "variance_dollars": -1624.28,
+    "variance_pct": -1.02,
+    "commentary": "In January, Sales expenses came in under budget by $1,624.28, a 1.0% favorable variance. The largest contributing category was Sales Commissions.",
+    "source": "rule_based"
+  },
+  {
+    "department": "Sales",
+    "month": 2,
+    "variance_dollars": -4373.29,
+    "variance_pct": -2.601,
+    "commentary": "In February, Sales expenses came in under budget by $4,373.29, a 2.6% favorable variance. The largest contributing category was Client Events.",
+    "source": "rule_based"
+  },
+  {
+    "department": "Sales",
+    "month": 3,
+    "variance_dollars": -3331.47,
+    "variance_pct": -1.882,
+    "commentary": "In March, Sales expenses came in under budget by $3,331.47, a 1.9% favorable variance. The largest contributing category was Travel & Entertainment.",
+    "source": "rule_based"
+  },
+  {
+    "department": "Sales",
+    "month": 4,
+    "variance_dollars": -8186.83,
+    "variance_pct": -4.625,
+    "commentary": "In April, Sales expenses came in under budget by $8,186.83, a 4.6% favorable variance. The largest contributing category was Sales Commissions.",
+    "source": "rule_based"
+  },
+  {
+    "department": "Sales",
+    "month": 5,
+    "variance_dollars": -2584.29,
+    "variance_pct": -1.431,
+    "commentary": "In May, Sales expenses came in under budget by $2,584.29, a 1.4% favorable variance. The largest contributing category was Travel & Entertainment.",
+    "source": "rule_based"
+  },
+  {
+    "department": "Sales",
+    "month": 6,
+    "variance_dollars": 4288.57,
+    "variance_pct": 2.423,
+    "commentary": "In June, Sales expenses exceeded budget by $4,288.57, a 2.4% unfavorable variance. The largest contributing category was Sales Commissions.",
+    "source": "rule_based"
+  },
+  {
+    "department": "Sales",
+    "month": 7,
+    "variance_dollars": 6644.49,
+    "variance_pct": 4.08,
+    "commentary": "In July, Sales expenses exceeded budget by $6,644.49, a 4.1% unfavorable variance. The largest contributing category was Travel & Entertainment.",
+    "source": "rule_based"
+  },
+  {
+    "department": "Sales",
+    "month": 8,
+    "variance_dollars": 12895.37,
+    "variance_pct": 7.669,
+    "commentary": "In August, Sales expenses exceeded budget by $12,895.37, a 7.7% unfavorable variance. The largest contributing category was Sales Commissions.",
+    "source": "rule_based"
+  },
+  {
+    "department": "Sales",
+    "month": 9,
+    "variance_dollars": 15743.18,
+    "variance_pct": 8.635,
+    "commentary": "In September, Sales expenses exceeded budget by $15,743.18, a 8.6% unfavorable variance. The largest contributing category was Sales Commissions.",
+    "source": "rule_based"
+  },
+  {
+    "department": "Sales",
+    "month": 10,
+    "variance_dollars": 4100.06,
+    "variance_pct": 2.145,
+    "commentary": "In October, Sales expenses exceeded budget by $4,100.06, a 2.1% unfavorable variance. The largest contributing category was Sales Commissions.",
+    "source": "rule_based"
+  },
+  {
+    "department": "Sales",
+    "month": 11,
+    "variance_dollars": -3816.81,
+    "variance_pct": -1.96,
+    "commentary": "In November, Sales expenses came in under budget by $3,816.81, a 2.0% favorable variance. The largest contributing category was Sales Commissions.",
+    "source": "rule_based"
+  },
+  {
+    "department": "Sales",
+    "month": 12,
+    "variance_dollars": 21988.54,
+    "variance_pct": 11.092,
+    "commentary": "In December, Sales expenses exceeded budget by $21,988.54, a 11.1% unfavorable variance. The largest contributing category was Sales Commissions.",
+    "source": "rule_based"
+  },
+  {
+    "department": "Technology",
+    "month": 1,
+    "variance_dollars": 9581.39,
+    "variance_pct": 4.095,
+    "commentary": "In January, Technology expenses exceeded budget by $9,581.39, a 4.1% unfavorable variance. The largest contributing category was Software Licenses.",
+    "source": "rule_based"
+  },
+  {
+    "department": "Technology",
+    "month": 2,
+    "variance_dollars": 1147.49,
+    "variance_pct": 0.465,
+    "commentary": "In February, Technology expenses exceeded budget by $1,147.49, a 0.5% unfavorable variance. The largest contributing category was Cloud Infrastructure.",
+    "source": "rule_based"
+  },
+  {
+    "department": "Technology",
+    "month": 3,
+    "variance_dollars": -4649.44,
+    "variance_pct": -1.788,
+    "commentary": "In March, Technology expenses came in under budget by $4,649.44, a 1.8% favorable variance. The largest contributing category was Cloud Infrastructure.",
+    "source": "rule_based"
+  },
+  {
+    "department": "Technology",
+    "month": 4,
+    "variance_dollars": -2964.05,
+    "variance_pct": -1.14,
+    "commentary": "In April, Technology expenses came in under budget by $2,964.05, a 1.1% favorable variance. The largest contributing category was Cloud Infrastructure.",
+    "source": "rule_based"
+  },
+  {
+    "department": "Technology",
+    "month": 5,
+    "variance_dollars": 824.48,
+    "variance_pct": 0.311,
+    "commentary": "In May, Technology expenses exceeded budget by $824.48, a 0.3% unfavorable variance. The largest contributing category was Cloud Infrastructure.",
+    "source": "rule_based"
+  },
+  {
+    "department": "Technology",
+    "month": 6,
+    "variance_dollars": -295.68,
+    "variance_pct": -0.114,
+    "commentary": "In June, Technology expenses came in under budget by $295.68, a 0.1% favorable variance. The largest contributing category was Software Licenses.",
+    "source": "rule_based"
+  },
+  {
+    "department": "Technology",
+    "month": 7,
+    "variance_dollars": 47594.39,
+    "variance_pct": 19.897,
+    "commentary": "In July, Technology expenses exceeded budget by $47,594.39, a 19.9% unfavorable variance. The largest contributing category was Cloud Infrastructure.",
+    "source": "rule_based"
+  },
+  {
+    "department": "Technology",
+    "month": 8,
+    "variance_dollars": -872.99,
+    "variance_pct": -0.353,
+    "commentary": "In August, Technology expenses came in under budget by $872.99, a 0.4% favorable variance. The largest contributing category was Cloud Infrastructure.",
+    "source": "rule_based"
+  },
+  {
+    "department": "Technology",
+    "month": 9,
+    "variance_dollars": -2539.36,
+    "variance_pct": -0.948,
+    "commentary": "In September, Technology expenses came in under budget by $2,539.36, a 0.9% favorable variance. The largest contributing category was Cloud Infrastructure.",
+    "source": "rule_based"
+  },
+  {
+    "department": "Technology",
+    "month": 10,
+    "variance_dollars": -9315.94,
+    "variance_pct": -3.318,
+    "commentary": "In October, Technology expenses came in under budget by $9,315.94, a 3.3% favorable variance. The largest contributing category was Contractor Services.",
+    "source": "rule_based"
+  },
+  {
+    "department": "Technology",
+    "month": 11,
+    "variance_dollars": 7747.46,
+    "variance_pct": 2.709,
+    "commentary": "In November, Technology expenses exceeded budget by $7,747.46, a 2.7% unfavorable variance. The largest contributing category was Software Licenses.",
+    "source": "rule_based"
+  },
+  {
+    "department": "Technology",
+    "month": 12,
+    "variance_dollars": -8174.32,
+    "variance_pct": -2.807,
+    "commentary": "In December, Technology expenses came in under budget by $8,174.32, a 2.8% favorable variance. The largest contributing category was Contractor Services.",
+    "source": "rule_based"
+  }
+]
