@@ -4,3 +4,8 @@
 # Optional: only needed if OPENAI_API_KEY is set and you want live LLM
 # commentary instead of the default rule-based generator.
 openai>=1.0.0
+
+# Required only for the Streamlit Cloud deployment (streamlit_app.py).
+# The core pipeline above does not need these.
+streamlit>=1.35.0
+pandas>=2.0.0
