@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>FUSE — Finance &amp; Strategy Agent</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="synthetic-banner">
+  All figures on this page are computed from a synthetic, simulated dataset — no real company or financial data is used.
+</div>
+
+<div class="topbar">
+  <div class="wordmark">
+    FUSE
+    <small>Finance &amp; Strategy Agent — budget variance, anomaly detection &amp; AI-output verification</small>
+  </div>
+  <div class="topbar-meta" id="run-meta"><!-- filled by app.js --></div>
+</div>
+
+<div class="layout">
+  <aside class="sidebar">
+    <h2>Problem</h2>
+    <p>Finance teams close the books on thousands of transactions a month and still have to answer one question by hand: <em>where did we miss the plan, and why?</em> Pulling the numbers, spotting the outliers, and writing the commentary usually falls on an analyst with a spreadsheet.</p>
+    <p>FUSE runs that loop end to end — SQL variance analysis, statistical anomaly detection, and AI-drafted commentary — but treats the AI layer as a junior analyst whose work gets checked, not as an oracle. Every claim the AI makes is independently re-derived from the same ground truth and labeled verified or unverified before anyone reads it.</p>
+
+    <h2>Architecture</h2>
+    <nav>
+      <a href="#summary">1. Summary metrics</a>
+      <a href="#variance">2. Budget vs. actual</a>
+      <a href="#anomalies">3. Flagged anomalies</a>
+      <a href="#insights">4. AI insights &amp; verification</a>
+      <a href="#assumptions">5. Assumptions</a>
+    </nav>
+
+    <h2 id="assumptions">Assumptions</h2>
+    <dl class="assumption-list" id="assumptions-list"><!-- filled by app.js --></dl>
+  </aside>
+
+  <main>
+
+    <section id="summary">
+      <h1>Top-line summary</h1>
+      <p class="section-sub">Computed once by the analysis and verification pipelines, then read here — nothing on this page is calculated live in the browser.</p>
+      <div class="metric-strip" id="metric-strip"><!-- filled by app.js --></div>
+    </section>
+
+    <section id="variance">
+      <h1>Budget vs. actual, by department</h1>
+      <p class="section-sub">Full-year totals (left) and the monthly variance trend behind them (right). Variance % = (actual − budget) / budget; positive is unfavorable (over budget).</p>
+      <div class="panel">
+        <div class="chart-row">
+          <div>
+            <svg id="chart-dept-bars" width="100%" height="320" viewBox="0 0 640 320" preserveAspectRatio="xMinYMin meet"></svg>
+            <div class="legend-row" id="bar-legend"></div>
+          </div>
+          <div>
+            <svg id="chart-trend" width="100%" height="320" viewBox="0 0 440 320" preserveAspectRatio="xMinYMin meet"></svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="anomalies">
+      <h1>Flagged anomalies</h1>
+      <p class="section-sub" id="anomaly-method-note"><!-- filled by app.js --></p>
+      <div class="panel">
+        <table class="data-table">
+          <thead>
+            <tr><th>Department</th><th>Month</th><th>Variance %</th><th>Variance $</th><th>z-score</th><th>Status</th></tr>
+          </thead>
+          <tbody id="anomaly-table-body"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="insights">
+      <h1>AI-generated insights &amp; verification</h1>
+      <p class="section-sub">Each commentary line below was generated, then parsed back into its individual factual claims (dollar variance, percent variance, direction, largest driver) and independently re-checked against the analysis layer. A claim that doesn't match within the documented tolerance is labeled <b>UNVERIFIED</b>, never silently accepted.</p>
+      <div class="panel">
+        <div class="insight-filters">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="verified">Verified only</button>
+          <button class="filter-btn" data-filter="unverified">Unverified only</button>
+        </div>
+        <div id="insight-list"></div>
+      </div>
+    </section>
+
+  </main>
+</div>
+
+<footer>
+  Data flow: <code>data_generation/</code> (synthetic transactions) → <code>analysis/</code> (SQL variance, reconciliation, anomaly detection) → <code>insights/</code> (rule-based or optional OpenAI commentary) → <code>verification/</code> (independent claim re-derivation) → this dashboard, which reads the three resulting JSON files bundled into <code>data.js</code> at build time. See <code>README.md</code> for the full write-up, including why this is a static-HTML dashboard rather than Power BI.
+</footer>
+
+<div id="tooltip"></div>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
