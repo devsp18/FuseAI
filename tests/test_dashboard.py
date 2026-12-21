@@ -7,6 +7,10 @@ from streamlit.testing.v1 import AppTest
 from fuse.config import PROJECT_ROOT
 
 APP = str(PROJECT_ROOT / "fuse" / "dashboard" / "app.py")
+SECTION_METRICS = {
+    "Transactions reconciled", "Exceptions", "Exception exposure",
+    "Claims checked", "Supported by the data", "Sentences withheld",
+}  # fmt: skip
 
 
 @pytest.fixture
@@ -21,44 +25,47 @@ def app(full_engine, monkeypatch):
     return at
 
 
+def _metric(at, label):
+    return next(m for m in at.metric if m.label == label)
+
+
 def test_all_tabs_render_without_errors(app):
-    assert [t.label for t in app.tabs] == [
-        "Overview", "Variance", "Reconciliation", "Anomalies", "Insights", "Ask",
-    ]  # fmt: skip
-    labels = [m.label for m in app.metric]
-    assert "Total actual spend" in labels
-    assert "Recon match rate" in labels
-    driver = next(m for m in app.metric if m.label == "Top variance driver")
-    assert driver.delta == "Marketing / Paid Media"
-    assert "Claims checked" in labels
+    labels = [t.label.split(": ", 1)[-1] for t in app.tabs]
+    assert labels == ["Overview", "Variance", "Reconciliation", "Anomalies", "Insights", "Ask"]
+    metric_labels = [m.label for m in app.metric]
+    assert "Actual spend" in metric_labels
+    assert "Recon match rate" in metric_labels
+    assert _metric(app, "Top driver").delta == "Marketing / Paid Media"
+    assert "Claims checked" in metric_labels
 
 
-def test_overview_shows_15_kpis_plus_section_metrics(app):
-    kpi_metrics = [m for m in app.metric if m.label not in {
-        "Transactions reconciled", "Exceptions", "Exception exposure",
-        "Claims checked", "Supported by the data", "Sentences withheld",
-    }]  # fmt: skip
+def test_overview_shows_all_15_kpis(app):
+    kpi_metrics = [m for m in app.metric if m.label not in SECTION_METRICS]
     assert len(kpi_metrics) == 15
 
 
 def test_default_insights_have_nothing_withheld(app):
-    withheld = next(m for m in app.metric if m.label == "Sentences withheld")
-    assert withheld.value == "0"
+    assert _metric(app, "Sentences withheld").value == "0"
 
 
 def test_hallucination_toggle_withholds_the_four_false_claims(app):
     app.toggle[0].set_value(True).run()
     assert not app.exception
-    withheld = next(m for m in app.metric if m.label == "Sentences withheld")
-    assert withheld.value == "4"
+    assert _metric(app, "Sentences withheld").value == "4"
+
+
+def test_period_preset_changes_scope(app):
+    before = _metric(app, "Actual spend").value
+    app.segmented_control(key="preset").set_value("Q4 25").run()
+    assert not app.exception
+    assert tuple(app.select_slider[0].value) == ("2025-10", "2025-12")
+    assert _metric(app, "Actual spend").value != before
 
 
 def test_department_filter_and_question(app):
-    app.multiselect[0].set_value(["Operations"]).run()
+    app.pills(key="departments").set_value(["Operations"]).run()
     assert not app.exception
-    assert app.markdown[1].value == "## Operations" or any(
-        md.value == "## Operations" for md in app.markdown
-    )
+    assert any(md.value == "## Operations" for md in app.markdown)
     app.text_input[0].set_value("Why was Operations over budget in July 2025?").run()
     assert not app.exception
     assert any("driven by Facilities" in md.value for md in app.markdown)
