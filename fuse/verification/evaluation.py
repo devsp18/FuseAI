@@ -33,10 +33,6 @@ class EvalOutcome(BaseModel):
     def flagged(self) -> bool:
         return self.report.status != "verified"
 
-    @property
-    def correct(self) -> bool:
-        return self.flagged == (self.case.label == "false")
-
 
 class EvalSummary(BaseModel):
     outcomes: list[EvalOutcome]

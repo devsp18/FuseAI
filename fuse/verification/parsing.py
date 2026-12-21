@@ -62,7 +62,6 @@ class PeriodMatch:
     start: str
     end: str
     span: tuple[int, int]
-    granularity: str
 
 
 def find_periods(sentence: str) -> list[PeriodMatch]:
@@ -87,7 +86,7 @@ def find_periods(sentence: str) -> list[PeriodMatch]:
                 start, end = f"{year}-{3 * q - 2:02d}", f"{year}-{3 * q:02d}"
             else:
                 start, end = f"{year}-01", f"{year}-12"
-            found.append(PeriodMatch(start, end, (m.start(), m.end()), kind))
+            found.append(PeriodMatch(start, end, (m.start(), m.end())))
             taken.append((m.start(), m.end()))
     return sorted(found, key=lambda p: p.span[0])
 
