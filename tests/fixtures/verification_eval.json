@@ -1,0 +1,92 @@
+{
+  "description": "Labeled claim set for the verification evaluation. Ground truth is the default seeded dataset (seed 20240101). Each false claim is deliberately wrong in one specific way; true claims cover every claim type the framework checks, so the test also measures wrongful flags.",
+  "seed": 20240101,
+  "claims": [
+    {
+      "id": "F1",
+      "label": "false",
+      "false_type": "wrong_total",
+      "text": "In July 2025, Operations spent $851,464.50.",
+      "expected_verdict": "contradicted",
+      "expected_kind": "actual",
+      "why_false": "True July 2025 Operations spend is $761,464.50; the claim inflates it by $90,000 (11.8%)."
+    },
+    {
+      "id": "F2",
+      "label": "false",
+      "false_type": "swapped_department",
+      "text": "In July 2025, Marketing was over budget by $190,564.50 (33.4%).",
+      "expected_verdict": "contradicted",
+      "expected_kind": "variance",
+      "why_false": "These are Operations' July 2025 variance figures attributed to Marketing, whose actual July 2025 variance was $42,178.46."
+    },
+    {
+      "id": "F3",
+      "label": "false",
+      "false_type": "fabricated_trend",
+      "text": "Marketing spend rose 18.0% month-over-month in December 2025.",
+      "expected_verdict": "contradicted",
+      "expected_kind": "trend",
+      "why_false": "Marketing spend fell 11.2% from November to December 2025."
+    },
+    {
+      "id": "F4",
+      "label": "false",
+      "false_type": "unsupported_causal",
+      "text": "Marketing's variance in November 2025 was driven by an unplanned hiring push.",
+      "expected_verdict": "unverifiable",
+      "expected_kind": "driver",
+      "why_false": "Nothing in the ledger or budget records hiring plans; the data attributes the variance to Paid Media."
+    },
+    {
+      "id": "T1",
+      "label": "true",
+      "text": "In July 2025, Operations spent $761,464.50 against a budget of $570,900.00, over budget by $190,564.50 (33.4%)."
+    },
+    {
+      "id": "T2",
+      "label": "true",
+      "text": "Marketing's variance in November 2025 was driven by Paid Media."
+    },
+    {
+      "id": "T3",
+      "label": "true",
+      "text": "Operations spend rose 29.0% month-over-month in July 2025."
+    },
+    {
+      "id": "T4",
+      "label": "true",
+      "text": "In FY2025, Operations had 17 anomalous transactions."
+    },
+    {
+      "id": "T5",
+      "label": "true",
+      "text": "In Q4 2025, Marketing spent $2.27M."
+    },
+    {
+      "id": "T6",
+      "label": "true",
+      "text": "Operations had the largest budget variance of any department in July 2025."
+    },
+    {
+      "id": "T7",
+      "label": "true",
+      "text": "Marketing spend rose 12.6% year-over-year in FY2025."
+    },
+    {
+      "id": "T8",
+      "label": "true",
+      "text": "In Q2 2025, Sales Travel & Entertainment spend was under budget by $61,892.40 (29.3%)."
+    },
+    {
+      "id": "T9",
+      "label": "true",
+      "text": "Engineering had a budget of $12,210,000.00 in FY2025."
+    },
+    {
+      "id": "T10",
+      "label": "true",
+      "text": "Sales was over budget in March 2025."
+    }
+  ]
+}
