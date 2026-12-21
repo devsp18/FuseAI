@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import os
 from collections.abc import Iterator
 
 import pytest
@@ -18,9 +19,15 @@ def full_dataset() -> SyntheticDataset:
 
 @pytest.fixture(scope="session")
 def full_engine(tmp_path_factory: pytest.TempPathFactory) -> Iterator[Engine]:
-    """A SQLite database with the default dataset loaded and the analysis stage run."""
-    path = tmp_path_factory.mktemp("full") / "fuse.db"
-    engine = get_engine(f"sqlite:///{path}")
+    """The default dataset loaded and analysed.
+
+    SQLite in a temp dir by default; set FUSE_TEST_DATABASE_URL to run the
+    suite against another database (CI does this with PostgreSQL).
+    """
+    url = os.environ.get("FUSE_TEST_DATABASE_URL")
+    if not url:
+        url = f"sqlite:///{tmp_path_factory.mktemp('full') / 'fuse.db'}"
+    engine = get_engine(url)
     build(engine)
     yield engine
     engine.dispose()

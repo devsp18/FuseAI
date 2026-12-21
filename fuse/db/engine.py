@@ -3,9 +3,10 @@
 from __future__ import annotations
 
 from pathlib import Path
+from typing import Any
 
 import pandas as pd
-from sqlalchemy import Engine, create_engine, delete
+from sqlalchemy import Engine, create_engine, delete, event
 
 from fuse.config import database_url
 from fuse.datagen import SyntheticDataset
@@ -31,7 +32,17 @@ def get_engine(url: str | None = None) -> Engine:
         path = url.removeprefix("sqlite:///")
         if path and path != ":memory:":
             Path(path).parent.mkdir(parents=True, exist_ok=True)
-    return create_engine(url, future=True)
+    engine = create_engine(url, future=True)
+    if engine.dialect.name == "sqlite":
+        # SQLite ignores foreign keys unless asked; enforce them like PostgreSQL does.
+        event.listen(engine, "connect", _sqlite_fk_on)
+    return engine
+
+
+def _sqlite_fk_on(dbapi_conn: Any, _record: Any) -> None:
+    cursor = dbapi_conn.cursor()
+    cursor.execute("PRAGMA foreign_keys=ON")
+    cursor.close()
 
 
 def load_dataset(engine: Engine, dataset: SyntheticDataset) -> dict[str, int]:
@@ -39,7 +50,8 @@ def load_dataset(engine: Engine, dataset: SyntheticDataset) -> dict[str, int]:
     migrate(engine)
     tables = dataset.tables()
     with engine.begin() as conn:
-        for name in reversed(OUTPUT_TABLES + LOAD_ORDER):
+        # Outputs reference the loaded tables, so they are cleared first.
+        for name in OUTPUT_TABLES + list(reversed(LOAD_ORDER)):
             conn.execute(delete(schema.metadata.tables[name]))
         for name in LOAD_ORDER:
             records = _records(tables[name])

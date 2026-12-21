@@ -141,7 +141,11 @@ def exceptions(engine: Engine, scope: Scope) -> pd.DataFrame:
     WHERE r.status <> 'matched' AND {where}
     ORDER BY r.period, r.reference_id
     """
-    return query_df(engine, sql, params)
+    frame = query_df(engine, sql, params)
+    for col in ("txn_amount", "ledger_amount", "amount_diff", "exposure"):
+        frame[col] = pd.to_numeric(frame[col], errors="coerce")
+    frame["lag_days"] = pd.to_numeric(frame["lag_days"], errors="coerce").astype("Int64")
+    return frame
 
 
 def summary(engine: Engine, scope: Scope) -> pd.DataFrame:
