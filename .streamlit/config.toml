@@ -1,0 +1,56 @@
+[server]
+headless = true
+runOnSave = false
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
+
+[theme]
+font = "IBM Plex Sans:https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&display=swap, sans-serif"
+codeFont = "IBM Plex Mono:https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&display=swap, monospace"
+headingFontWeights = [600, 600, 600, 500, 500, 500]
+headingFontSizes = ["1.75rem", "1.3rem", "1.05rem", "1rem", "0.95rem", "0.9rem"]
+baseFontSize = 15
+metricValueFontSize = "1.45rem"
+metricValueFontWeight = 500
+baseRadius = "0.4rem"
+showWidgetBorder = true
+
+[theme.light]
+primaryColor = "#2a78d6"
+backgroundColor = "#fcfcfb"
+secondaryBackgroundColor = "#f3f2ee"
+textColor = "#1d1c1a"
+linkColor = "#256abf"
+borderColor = "#e1e0d9"
+redColor = "#d03b3b"
+greenColor = "#0a7f0a"
+orangeColor = "#c4612f"
+# Department slots 1-4 (validated: CVD dE >= 9.1, normal-vision dE >= 22.9).
+chartCategoricalColors = ["#2a78d6", "#eb6834", "#1baf7a", "#eda100"]
+chartSequentialColors = ["#cde2fb", "#b7d3f6", "#9ec5f4", "#86b6ef", "#6da7ec", "#5598e7", "#3987e5", "#2a78d6", "#256abf", "#1c5cab"]
+chartDivergingColors = ["#1c5cab", "#5598e7", "#9ec5f4", "#f0efec", "#fea79f", "#f45956", "#b0081d"]
+
+[theme.light.sidebar]
+backgroundColor = "#f3f2ee"
+
+[theme.dark]
+primaryColor = "#3987e5"
+backgroundColor = "#1a1a19"
+secondaryBackgroundColor = "#252523"
+textColor = "#f0efec"
+linkColor = "#6da7ec"
+borderColor = "#2c2c2a"
+redColor = "#e66767"
+greenColor = "#0ca30c"
+orangeColor = "#ec835a"
+# Same hues stepped for the dark surface (validated: CVD dE >= 8.4, all >= 3:1).
+chartCategoricalColors = ["#3987e5", "#d95926", "#199e70", "#c98500"]
+chartSequentialColors = ["#104281", "#184f95", "#1c5cab", "#256abf", "#2a78d6", "#3987e5", "#5598e7", "#6da7ec", "#86b6ef", "#9ec5f4"]
+chartDivergingColors = ["#5598e7", "#256abf", "#184f95", "#383835", "#941724", "#b53a3e", "#e76767"]
+
+[theme.dark.sidebar]
+backgroundColor = "#141413"
