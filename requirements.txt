@@ -1,0 +1,3 @@
+# Used by Streamlit Community Cloud. Installs this package in editable mode so the
+# app finds its data folder and evaluation fixture inside the checkout.
+-e .
