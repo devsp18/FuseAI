@@ -35,9 +35,6 @@ fuse = "fuse.cli:main"
 [tool.setuptools.packages.find]
 include = ["fuse*"]
 
-[tool.setuptools.package-data]
-"fuse.dashboard" = ["*.py"]
-
 [tool.ruff]
 line-length = 100
 target-version = "py311"

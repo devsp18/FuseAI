@@ -1,0 +1,10 @@
+services:
+  fuse:
+    build: .
+    image: fuse-finance:local
+    ports:
+      - "8501:8501"
+    environment:
+      FUSE_LLM_PROVIDER: ${FUSE_LLM_PROVIDER:-fake}
+      # Optional; only used when FUSE_LLM_PROVIDER=openai. Read from your shell or .env.
+      OPENAI_API_KEY: ${OPENAI_API_KEY:-}
